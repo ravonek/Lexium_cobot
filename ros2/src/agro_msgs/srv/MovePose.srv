@@ -1,0 +1,11 @@
+# Move the TCP to a Cartesian pose.
+# target.header.frame_id: any TF frame ("" = arm base frame); it is transformed to the base frame.
+geometry_msgs/PoseStamped target   # m, quaternion
+bool linear                  # true: straight line (JAKA moveL); false: joint interpolation (IK + joint_move)
+float64 speed                # linear: m/s, joint: rad/s; 0 = node default
+float64 accel                # linear: m/s^2, joint: rad/s^2; 0 = node default
+bool wait                    # true: reply after the motion has finished
+---
+bool success
+string message
+geometry_msgs/Pose pose      # TCP pose in the base frame at reply time

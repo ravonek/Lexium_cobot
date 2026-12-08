@@ -1,0 +1,13 @@
+wheeltec_gripper:
+  ros__parameters:
+    port: /dev/ttyACM0
+    motor_id: 1
+    microstep: 32
+    open_angle_deg: 21.0      # fully open = mechanical stop (measured 20.8-21.1 deg)
+    closed_angle_deg: 1871.0  # fully closed with nothing between fingers
+    speed: 10.0               # rad/s (motor), tested 5..40 on 12 V; grasp tested at 10 and 20
+    grip_angle_deg: 1000.0    # ~/grip limit = squeeze force; holds a ~65 mm tomato lifted (2026-11-25), 800 did not
+    grip_speed: 5.0           # rad/s for ~/grip
+    poll_rate: 20.0           # Hz
+    stall_tolerance_deg: 30.0 # stopped this far short of target while closing => object grasped
+    move_timeout: 15.0        # s, for open/close services

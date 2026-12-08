@@ -1,0 +1,10 @@
+# Joint-space move of the arm (JAKA joint_move)
+float64[] positions          # rad, 6 values
+bool relative                # true: positions are added to the current joints
+float64 speed                # rad/s, 0 = node default
+float64 accel                # rad/s^2, 0 = node default
+bool wait                    # true: reply after the motion has finished
+---
+bool success
+string message
+float64[] positions          # joints at reply time, rad
