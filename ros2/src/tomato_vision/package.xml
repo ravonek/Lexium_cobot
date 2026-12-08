@@ -1,0 +1,16 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>tomato_vision</name>
+  <version>0.1.0</version>
+  <description>Tomato detection, ripeness and 3D localisation with RealSense D435i + YOLO-seg.</description>
+  <maintainer email="maytan.erasyl@gmail.com">yerassyl</maintainer>
+  <license>MIT</license>
+  <exec_depend>rclpy</exec_depend>
+  <exec_depend>agro_msgs</exec_depend>
+  <exec_depend>geometry_msgs</exec_depend>
+  <exec_depend>sensor_msgs</exec_depend>
+  <exec_depend>visualization_msgs</exec_depend>
+  <exec_depend>launch_ros</exec_depend>
+  <!-- python deps (ultralytics, torch, pyrealsense2, opencv): vision/requirements.txt -->
+  <export><build_type>ament_python</build_type></export>
+</package>

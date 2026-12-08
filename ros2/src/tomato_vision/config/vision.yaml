@@ -1,0 +1,9 @@
+tomato_vision:
+  ros__parameters:
+    imgsz: 640
+    width: 1280
+    height: 720
+    fps: 30
+    serial: ""                          # RealSense serial, "" = first camera found
+    frame_id: camera_color_optical_frame
+    publish_image: true                 # annotated image is drawn only when someone subscribes
