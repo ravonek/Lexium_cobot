@@ -2,7 +2,7 @@
 
 # 🍅 LEXIUM AGRO
 
-### Autonomous Mobile Manipulation for Hydroponic Greenhouses
+### Autonomous Mobile Mаnipulation for Hydroponic Greenhouses
 
 **See · understand · reach · grasp · sort**
 
